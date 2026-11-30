@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Explora los medios visuales de KONO."
+    >
+    <title>KONO — Medios</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/medios.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-logo" href="index.html" aria-label="KONO, inicio">
+        KONO
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Abrir menú"
+      >
+        <span class="menu-toggle-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Navegación principal">
+        <ul class="navigation-list">
+          <li><a href="medios.html" aria-current="page">medios</a></li>
+          <li><a href="estrategias.html">estratégias</a></li>
+          <li><a href="costos.html">costos</a></li>
+          <li><a class="register-link" href="identidad.html">identidad</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="media-section" aria-labelledby="media-title">
+        <h1 class="about-title" id="media-title">medios</h1>
+
+        <div
+          class="media-carousel"
+          role="region"
+          aria-roledescription="carrusel"
+          aria-label="Presentación de imágenes"
+        >
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 10" aria-hidden="false">
+            <img class="media-image" src="assets/images/comunity app.png" alt="Espacio para la imagen 1">
+            <figcaption class="media-caption">
+              <p>Comunity App</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_foto1.png" alt="Espacio para la imagen 2">
+            <figcaption class="media-caption">
+              <p>Foto de Producto</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_billboard.png" alt="Espacio para la imagen 3">
+            <figcaption class="media-caption">
+              <p>Billboard</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_foto2.png" alt="Espacio para la imagen 4">
+            <figcaption class="media-caption">
+              <p>Foto de producto</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_insta.png" alt="Espacio para la imagen 5">
+            <figcaption class="media-caption">
+              <p>Post de Instagram</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="6 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_merch.jpg" alt="Espacio para la imagen 6">
+            <figcaption class="media-caption">
+              <p>Merchandise</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="7 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_building.jpg" alt="Espacio para la imagen 7">
+            <figcaption class="media-caption">
+              <p>field experience building</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="8 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_lab.jpg" alt="Espacio para la imagen 8">
+            <figcaption class="media-caption">
+              <p>field experience inside - "GET TO KNOW THE BRAND"</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="9 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medio_tag informativo.png" alt="Espacio para la imagen 9">
+            <figcaption class="media-caption">
+              <p>Tag informativo</p>
+            </figcaption>
+          </figure>
+          <figure class="media-slide" role="group" aria-roledescription="diapositiva" aria-label="10 de 10" aria-hidden="true" hidden>
+            <img class="media-image" src="assets/images/medios_foto3.png" alt="Espacio para la imagen 10">
+            <figcaption class="media-caption">
+              <p>Foto de producto</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="media-controls" aria-label="Controles de la presentación">
+          <button class="media-control-button" type="button" data-media-previous>
+            Anterior
+          </button>
+          <div class="media-indicators" aria-label="Seleccionar imagen">
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 1" aria-current="true" data-media-index="0"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 2" data-media-index="1"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 3" data-media-index="2"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 4" data-media-index="3"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 5" data-media-index="4"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 6" data-media-index="5"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 7" data-media-index="6"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 8" data-media-index="7"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 9" data-media-index="8"></button>
+            <button class="media-indicator" type="button" aria-label="Mostrar imagen 10" data-media-index="9"></button>
+          </div>
+          <button class="media-control-button" type="button" data-media-next>
+            Siguiente
+          </button>
+        </div>
+        <p class="media-counter" aria-live="polite">Imagen 1 de 10</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-logo" href="index.html" aria-label="KONO, volver al inicio">KONO</a>
+    </footer>
+  </body>
+</html>
